@@ -491,6 +491,7 @@ export const ZetaIconNameList = [
   "print_directory_list",
   "print_test_label",
   "printer_profile_deployment",
+  "printer_profile_manager",
   "printer",
   "priority_important",
   "priority",
@@ -1209,6 +1210,7 @@ export type ZetaIconName = "aac_attach"
  | "print_directory_list"
  | "print_test_label"
  | "printer_profile_deployment"
+ | "printer_profile_manager"
  | "printer"
  | "priority_important"
  | "priority"

@@ -26,7 +26,7 @@ jobs:
         run: yarn install --immutable
 
       - name: Compile Typescript files
-        run: tsc
+        run: yarn tsc
 
       - name: Upgrade npm (trusted publishing needs >= 11.5.1)
         run: npm install -g npm@latest
